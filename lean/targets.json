@@ -24,6 +24,30 @@
           "value": "若答案为是，就能确定从五阶起，每一阶都存在含负项成员的正交意大利方阵对，从而把论文中的构造所覆盖的范围推广至所有这些阶数。"
         }
       },
+      "review": {
+        "boundary_cases": "The cutoff includes order five. The line-sum condition excludes all-zero lines, with zeros elsewhere ignored in testing alternation. Equal and unequal symbol labels are all tested for orthogonality.",
+        "correspondence": {
+          "conclusion": "For each eligible order the proposition requires two Italian squares of that order that are orthogonal to each other and have a negative entry in at least one member.",
+          "correspondence": "The increasing correspondence between one-based paper indices and the finite Lean indices preserves adjacency among nonzero entries and every term of the plane inner product. The signed-array representation is bijective for Italian squares.",
+          "definitions": "The definitions on printed pages four, five and seven give signed entries on each of three line directions, the Latin case with only zero and one coefficients, and the Frobenius pairing for every pair of symbol planes.",
+          "hypotheses": "The only hypothesis on the order is the lower bound of five. Being Italian, being orthogonal and having a non-Latin member are simultaneous requirements on the same existential witnesses.",
+          "reviewer": "site-review-ufyJ9l5XRtwrDirk3rHnmnfLyPc2tP5HyyS55BA5QCQ",
+          "scope": "The first part of the problem permits one or two non-Latin members. The separately stated second part requires two non-Latin members at every eligible order.",
+          "source_statement": "The first part of Problem Eight dot One on printed page twenty-six asks for a pair of orthogonal Italian squares with at least one non-Latin member at every integer order from five onward."
+        },
+        "dependencies": "The frozen declaration imports Mathlib and uses finite indices, finite sums and integer arithmetic. The paper’s constructions supply context for part of the range. The proposition assumes no prior construction.",
+        "domains": "The order ranges over natural numbers with lower bound five. Rows, columns and symbols each range over the full ordered index set for that order. Coefficients and inner products are exact integers.",
+        "evidence": {
+          "audit_sha256": "c86672632a59d57e57f9e0d692eed2ad932139512b213168ae3992d3ff981faa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e64f0240b06e1d50073830ec0052f25b22fedbbd707e98f5f34da57697392176"
+        },
+        "nonvacuity": "The guard holds at five and at arbitrarily large orders. The paper gives examples at five and six, and credits the order-six pair to Brualdi and Dahl. The universal question requires coverage beyond the families in the paper.",
+        "preparer": "site-publication-77e3152b3cd2d038a074aa3686a76c4cc522ab71",
+        "reviewer": "site-review-ufyJ9l5XRtwrDirk3rHnmnfLyPc2tP5HyyS55BA5QCQ",
+        "source_sha256": "4d7c5d958a11fdb286de16b894aa8d5b7126836f2e39bfa7b2afe7ad20d8c3d7",
+        "target_digest": "2e645c947ac6ae761986907c51af61fc4dbb4115f8d0d050b91430fac9e1f771"
+      },
       "source": {
         "authors": [
           "Alena Ernst",
@@ -38,7 +62,7 @@
         "revision": "77e3152b3cd2d038a074aa3686a76c4cc522ab71",
         "sha256": "4d7c5d958a11fdb286de16b894aa8d5b7126836f2e39bfa7b2afe7ad20d8c3d7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2e645c947ac6ae761986907c51af61fc4dbb4115f8d0d050b91430fac9e1f771"
     }
   }
