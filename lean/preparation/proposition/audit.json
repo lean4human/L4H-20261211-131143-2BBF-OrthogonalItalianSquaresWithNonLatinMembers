@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The arithmetic guard holds at five and fails at four. Negative orders cannot meet the paper’s lower bound.",
+      "clause": "order",
+      "conclusion": "At every eligible order the conclusion is an existence claim for two squares of that order.",
+      "definitions": "A positive integer order gives the same number of rows, columns and symbols for each member of the pair.",
+      "dependencies": "This clause uses the natural-number order comparison. The constructions cited in the paper do not occur in the guard.",
+      "hypotheses": "An integer at least five belongs to the naturals. The Lean guard therefore allows exactly the orders in the paper.",
+      "nonvacuity": "The guard is satisfied at five and at every larger natural number, giving an unbounded set of orders.",
+      "quantifiers": "The universal binder for the order precedes the existential witnesses. The pair may depend on the eligible order.",
+      "scope_and_credit": "Both original questions on printed page twenty-six use this cutoff. The five paper authors posed both questions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The increasing relabelling from one-based paper indices to finite Lean indices preserves endpoints and the order on every axis.",
+      "clause": "coefficients",
+      "conclusion": "Reading the nonzero coefficients gives back exactly the positively and negatively signed symbols in every cell.",
+      "definitions": "The cube records a signed formal sum at each cell. Its integer coefficient marks a negative occurrence, absence or a positive occurrence of that symbol.",
+      "dependencies": "The finite index set and integer equality suffice for this clause. The line clauses impose the additional compatibility conditions.",
+      "hypotheses": "The common cube type fixes each axis at the same size. The alphabet belongs to the Italian predicate imposed on each witness.",
+      "nonvacuity": "Each admissible order supplies index triples, and the alphabet allows both signs for a present symbol and zero for absence.",
+      "quantifiers": "Every triple of row, column and symbol indices is tested. Both witnesses are subject to the identical test.",
+      "scope_and_credit": "Definitions Two dot Five and Two dot Seven give the coefficient alphabet and the signed-symbol meaning of the array.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An all-zero line sums to zero. A single positive entry is allowed, and a single negative entry fails the sum requirement. Intervening zeros leave the next nonzero entries consecutive.",
+      "clause": "alternating-lines",
+      "conclusion": "Alternation and a sum of one force an odd nonempty sequence with positive endpoints. Conversely alternation with positive endpoints gives a sum of one.",
+      "definitions": "The coefficient alphabet makes distinct consecutive nonzero entries opposite in sign. The alternating nonzero sequence sums to zero at even length and to its starting sign at odd length.",
+      "dependencies": "The interpretation uses the signed alphabet and exact integer finite sums, alongside the given order on each finite index set.",
+      "hypotheses": "The equivalence uses the finite linear order of each axis and the two permitted nonzero coefficients. Each of the three families has the line-sum condition.",
+      "nonvacuity": "A line with one positive coefficient is allowed. At each admissible order the row, column and vertical quantifiers each have instances.",
+      "quantifiers": "The three families fix two indices and vary the column, row or symbol index in turn. Each ordered pair of nonzero entries with no intervening nonzero entry is tested.",
+      "scope_and_credit": "The three line directions come from the alternating sign hypermatrix and Italian square definitions on printed pages five and seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One negative entry anywhere suffices for non-Latinity. The all-zero cube fails the Italian condition even though its entries avoid the negative sign.",
+      "clause": "latin-condition",
+      "conclusion": "The resulting singleton incidences mean one symbol in each cell and one occurrence of each symbol per row and column, exactly the Latin definition.",
+      "definitions": "If there are no negative entries, the signed alphabet leaves only zero and one, and the line sum gives exactly one positive entry in every direction.",
+      "dependencies": "The equivalence uses the Italian condition through its coefficient alphabet and all three line-sum conditions.",
+      "hypotheses": "The Latin predicate occurs on witnesses that are already required to be Italian. The underlying line-sum conditions are available on all three axes.",
+      "nonvacuity": "The paper identifies permutation hypermatrices as Latin examples and exhibits Italian squares with negative coefficients.",
+      "quantifiers": "Every coefficient is tested for absence of the negative sign. Within an Italian cube, non-Latin means some triple has a negative coefficient.",
+      "scope_and_credit": "The paper’s correspondence between Latin squares and permutation hypermatrices, and its signed-square definition, justify the predicate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The test includes pairs with equal symbol labels. A cell product with a zero factor is zero, and a product of two negative signs is positive.",
+      "clause": "orthogonality",
+      "conclusion": "Each plane from the first square has inner product exactly one with every plane from the second square.",
+      "definitions": "Expanding the Frobenius inner product gives a sum of products at matching cells, one signed coefficient from each plane.",
+      "dependencies": "The two finite sums implement the Frobenius product and range over the two cell axes, using the previously fixed symbol indices.",
+      "hypotheses": "The witnesses are Italian squares with the same order. Their signed coefficients and the sums of products use exact integers.",
+      "nonvacuity": "There are symbol-plane pairs to test at every admissible order. The published order-six example meets the test.",
+      "quantifiers": "The symbol indices from the two squares are bound independently. At fixed symbols, the inner sums range over all common row and column indices.",
+      "scope_and_credit": "Definition Two dot Ten gives this test for Italian squares and uses the signed planes described in Definition Two dot Seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two Latin witnesses fail the disjunction. A single cube cannot serve twice, since each of its planes has squared norm at least the order by the nonempty rows.",
+      "clause": "pair-and-non-latin-member",
+      "conclusion": "The proposition records the affirmative side of the first question by asserting simultaneous existence, orthogonality and a non-Latin member for each eligible order.",
+      "definitions": "The signed cube of an Italian square is non-Latin exactly when it contains a negative entry. The disjunction allows either member or both to have such an entry.",
+      "dependencies": "The clause uses the three local predicates. None of its existence claims depend on a theorem about prescribing row and column margins.",
+      "hypotheses": "The common order is at least five. No witness is preassigned, and the target is quantified over all eligible orders, including those beyond the published product family.",
+      "nonvacuity": "The order-six example meets the claim at its own order. The product constructions cover some other orders, leaving the universal question unresolved in the cited paper.",
+      "quantifiers": "Each eligible order has two existential witnesses. The Italian predicates, the orthogonality relation and the final disjunction apply to those same witnesses.",
+      "scope_and_credit": "The first part of Problem Eight dot One is posed by the five cited authors. The second part demands two non-Latin members. The paper credits Brualdi and Dahl for the order-six construction.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e64f0240b06e1d50073830ec0052f25b22fedbbd707e98f5f34da57697392176",
+  "repository": "lean4human/L4H-20261211-131143-2BBF-OrthogonalItalianSquaresWithNonLatinMembers",
+  "reviewer_operation": "site-review-ufyJ9l5XRtwrDirk3rHnmnfLyPc2tP5HyyS55BA5QCQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Problem Eight dot One on printed page twenty-six expressly asks the first question, which allows at least one non-Latin member, and the stronger second question, which requires two. This audit accounts for the entire first question. The order clause covers every order from five upward. The coefficient, line and Latin clauses implement the complete signed-square and Latin-square definitions. The orthogonality clause applies the Frobenius condition to every pair of symbol planes. The final clause asserts the simultaneous existence and non-Latin requirement for those same two witnesses. The cited construction for a family of orders is partial progress.",
+  "source_digest": "4d7c5d958a11fdb286de16b894aa8d5b7126836f2e39bfa7b2afe7ad20d8c3d7",
+  "target_id": "proposition"
+}
