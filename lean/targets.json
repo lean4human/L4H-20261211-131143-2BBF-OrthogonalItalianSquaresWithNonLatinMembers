@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-131143-2BBF-OrthogonalItalianSquaresWithNonLatinMembers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 5$, do there exist two orthogonal Italian squares of order $n$, at least one of which is not a Latin square?",
+          "title": "Orthogonal Italian squares with at least one non-Latin member",
+          "value": "An affirmative answer would establish that orthogonal Italian squares can have a genuinely signed member at every order from five onward, extending the range covered by the known constructions in the paper."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 5$，是否都存在两个正交的 $n$ 阶意大利方阵，其中至少一个不是拉丁方阵？",
+          "title": "至少一个成员为非拉丁方阵的正交意大利方阵对",
+          "value": "若答案为是，就能确定从五阶起，每一阶都存在含负项成员的正交意大利方阵对，从而把论文中的构造所覆盖的范围推广至所有这些阶数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alena Ernst",
+          "Stefano Lia",
+          "Cian O’Brien",
+          "John Sheekey",
+          "Jens Zumbrägel"
+        ],
+        "locator": "Section 8, Problem 8.1, first clause (not both Latin), printed page 26.",
+        "path": "README.md",
+        "prior_credit": "Ernst, Lia, O’Brien, Sheekey and Zumbrägel posed the first clause of Problem Eight dot One. The first assertion of Theorem Seven dot Seven constructs orthogonal pairs with two non-Latin members at positive multiples of five, six, seven or eleven, with multiplier two excluded. Example Two dot Twelve presents Brualdi and Dahl’s order-six construction.",
+        "revision": "77e3152b3cd2d038a074aa3686a76c4cc522ab71",
+        "sha256": "4d7c5d958a11fdb286de16b894aa8d5b7126836f2e39bfa7b2afe7ad20d8c3d7"
+      },
+      "state": "preparing",
+      "target_digest": "2e645c947ac6ae761986907c51af61fc4dbb4115f8d0d050b91430fac9e1f771"
+    }
+  }
 }
